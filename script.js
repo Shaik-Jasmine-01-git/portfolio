@@ -16,8 +16,6 @@ else if(hour < 17){
 else{
     message="Good Evening";
 }
-
-
 document.getElementById("greeting").innerText=message + ", I am Jasmine ";
 console.log(message);
 
