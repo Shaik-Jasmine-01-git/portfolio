@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+
+</head>
+<body>
+       <!---HEADER- part--->
+    <header class="header-content" >
+        <div style="display:flex; justify-content: space-between; align-items: center; padding: 10px;">
+        <h3 >Jasmine Shaik</h3> 
+        <nav class="na">
+            <a href="1">About </a>
+            <a href="2">Education </a>
+            <a href="2">Skills </a>
+            <a href="3">Projects </a>
+            <a href="4">Contact </a>
+        </nav>  
+
+        <button id="themeBtn" style=" margin-right: 10px; border: 1px solid #434040;border-radius: 5px; padding: 5px 10px; cursor: pointer;" >Dark</button>
+        </div>
+    </header>
+
+    <hr>
+    <!-----main -->
+    <main>
+        <img src="/home/user/Downloads/pass_pic.jpg" alt="Portfolio Image" style="max-width: 170px; max-height: 170px; border-radius: 50%;float: right;">
+        <h1 id="greeting" style="text-align: left; margin-top: 20px;" ></h1>
+        <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Currently pursuing my degree in Computer Science and Engineering at RGUKT Nuzvid.i am strongly passionate about pursuing an\
+             education at an IIT and fulfilling my Hajj Pilgrimage.</p>
+        <button >View Projects</button> &nbsp; <button >Contact Me</button>
+    
+        <hr>
+
+        <!--section-->
+
+        <section style="margin-top: 50px; margin-top: 50px;">
+            <h2>About Me</h2>
+            <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hello! I'm Jasmine, a passionate student with a keen interest in Artificial Intelligence and emerging technologies. I enjoy exploring new technologies, expanding my knowledge, and continuously improving my technical skills. 
+                I am always enthusiastic about embracing new challenges and learning innovative concepts.<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;Beyond academics and technology, I have a strong interest in community service and helping others. I am proud to be an Ex-NCC Cadet and a volunteer at Akhanda Seva Samsthan, an NGO,
+                where I value the opportunity to contribute to society and make a positive difference.<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;My hobbies include exploring new technologies, learning new things, reading, and engaging in activities that contribute to my personal growth.
+            </p>
+            <ul class="hobby">
+                <li>Reading Books</li>
+                <li>Workout</li>
+                <li>Listening Music</li>
+                <li>learning new things</li>
+            </ul>
+        </section>
+<br><hr>
+        
+        <!-----graduation data-->
+
+        <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+            <caption style="text-align: left; margin-top: 20px;font-weight:bold;font-size:25px;">Education</caption>
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.Tech in CSE</td>
+                    <td>RGUKT Nuzvid</td>
+                    <td>2025 - Present</td>
+                </tr>
+                <tr>
+                    <td>PUC</td>
+                    <td>RGUKT Nuzvid</td>
+                    <td>2023 - 2025</td>
+                </tr>
+                <tr>
+                    <td>SSC</td>
+                    <td>M.G.Z.P.H.School</td>
+                    <td>2023</td>
+            </tbody>
+
+        </table>
+
+        <br><hr>
+
+        <!--skills-->
+
+        <h1 style="text-align: center; margin-top: 20px;">Skills</h1>
+       <div class="container">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Python</div>
+            <div class="card">SQL</div>
+            <div class="card">C</div>
+        </div>
+
+
+
+        <!---projects-->
+
+        <h1>Projects</h1>
+        <p>Here are some of the projects I have worked on:</p>
+        <ul>
+            <li>Not yet</li>
+        </ul>
+
+        <hr>
+
+        <!---contact-->
+        <h1>Contact</h1>
+        <div class="contact">
+            <div>
+                <form>
+                    
+                    <input type="text" id="name" name="name"placeholder="your name" required>
+                    <br>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                    <br>
+                    <textarea id="message" name="message" placeholder="Message"></textarea>
+                    <br>
+                    <button type="submit">Sent</button>
+                    <p id="formMsg"></p>
+                </form>
+            </div>
+            <div>
+                <iframe src="https://www.openstreetmap.org/export/embed.html" title="Campus Map" > </iframe>
+                <nav style="display: flex; gap: 5px; font-size: 14px; margin-top: 10px;">
+                    <a href="https://github.com/Shaik-Jasmine-01-git" target="_blank" rel="noopener">Github</a>
+                    <a href="https://www.linkedin.com">Linkedin</a> 
+                    <a href="mailto:jasushaik10@gmail.com">Email</a>
+                </nav>
+            </div>
+        </div>
+
+        <hr>
+    </main>
+
+    <!---footer part-->
+    <footer style=" margin-top: 20px;">
+        <div style="display:flex;justify-content: space-between;">
+            <p>&copy; 2026 Jasmine Shaik. All rights reserved.</p>
+            <a href="#top" style="text-align:right;">Back to Top</a> 
+        </div>
+    </footer>
+</body> 
+</html>

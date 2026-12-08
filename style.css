@@ -1,0 +1,127 @@
+*{
+    box-sizing:border-box;
+    margin:5px;
+    padding:o;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:var(--big);
+    color:var(--text);
+    line-height:1.6;
+}
+body.dark{
+    background-color: #121212;
+    color:white;
+}
+body.dark header{
+    background-color: #222;
+    color:white;
+}
+header {
+    background-color: #fffdfd;
+    padding: 2px;
+    text-align: center;
+}
+.na {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    font-size:14px;
+}
+a{
+    text-decoration: none;
+    margin-right: 1rem;
+    color:#222;
+}
+a:hover{
+    text-decoration: underline;
+}
+@media(max-width: 660px){
+    nav {
+        flex-direction: column;
+    }
+    .hero h1{font-size: 1.8rem;}
+}
+button{
+    border:1px solid #222;
+    padding: 10px 20px;
+    cursor:pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius:20px;
+}
+button:hover{
+    background-color: rgb(50, 50, 51);
+    color: white;
+}
+.hobby {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.hobby li {
+    background-color: rgb(251, 240, 218);
+    padding: 5px 10px;
+    border: 2px solid rgb(240, 232, 215);
+    border-radius: 20px;
+    cursor: pointer;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+thead{
+    background-color: rgb(249, 227, 193);
+}
+tr {
+    border: 1px solid rgb(249, 227, 193);
+    padding: 12px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: left;
+    background-color: rgb(245, 248, 249);
+}
+
+.contact {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.contact > div {
+    flex: 1;
+}
+
+.contact iframe {
+    width: 100%;
+}
+form {
+    width: 100%;
+}
+
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    
+}
