@@ -102,7 +102,7 @@ tr {
 .contact {
     display: flex;
     width: 100%;
-    gap: 20px;
+    gap: 16x;
     box-sizing: border-box;
 }
 
@@ -123,5 +123,6 @@ form textarea {
     width: 100%;
     box-sizing: border-box;
     padding: 10px;
+    resize: none;
     
 }
